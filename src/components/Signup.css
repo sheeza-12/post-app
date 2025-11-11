@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #a8e6a3, #90caf9); /* soft light green to light blue */
+  min-height: 100vh; /* full height */
+}
+
+
+.signup-form, 
+.signup-form * {
+  box-sizing: border-box;
+}
+
+/* Form container */
+.signup-form {
+  max-width: 300px; /* aur chhota */
+  width: 90%;       /* responsive for small screens */
+  margin: 100px auto 50px;
+  padding: 25px 20px; /* thoda kam padding */
+  background: linear-gradient(135deg, #ffffff, #e0f7fa); /* subtle gradient */
+  color: #333;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+  border-left: 5px solid #4caf50; /* professional accent */
+}
+
+/* Form heading */
+.signup-form h2 {
+  text-align: center;
+  margin-bottom: 20px; /* thoda kam space */
+  font-size: 24px;     /* slightly smaller */
+  color: #4caf50;
+}
+
+/* Input fields */
+.signup-form input {
+  width: 100%;
+  display: block;
+  padding: 10px 12px; /* thoda kam padding */
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  color: #333;
+  font-size: 14px; /* slightly smaller */
+  transition: all 0.3s ease;
+}
+
+.signup-form input:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+/* Error messages */
+.signup-form .error {
+  font-size: 12px; /* thoda chhota */
+  margin-top: -8px;
+  margin-bottom: 10px;
+  color: red;
+}
+
+/* Submit button */
+.signup-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px; /* thoda chhota */
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.signup-form button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+/* Generated username text */
+.signup-form p {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #ff9800;
+}

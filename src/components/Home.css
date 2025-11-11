@@ -1,0 +1,382 @@
+
+.title {
+  text-align: center;
+}
+
+.posts-container {
+  display: flex;
+  flex-direction: column; /* vertical stacking ke liye */
+  gap: 20px;
+  align-items: center; /* center me align karne ke liye */
+}
+
+.post-card {
+  border: 1px solid #ccc;
+  border-radius: 10px 3px;
+  padding: 10px;
+  width: 300px;
+  background-color: white;
+  position: relative;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dots {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.dropdown-content {
+  display: block;
+  position: absolute;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 5px;
+}
+
+.post-image {
+  width: 100%;
+  height: auto; 
+  max-height: 300px; 
+  object-fit: contain; 
+  border-radius: 8px;
+  margin-top: 8px;
+  background-color: #f0f0f0; 
+}
+
+.post-desc {
+  margin-top: 10px;
+}
+
+.post-tags {
+  color: gray;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+}
+
+.like-btn,
+.comment-btn,
+.share-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.liked {
+  color: red;
+}
+
+.comment-section {
+  margin-top: 8px;
+  background: #f9f9f9;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.comment-input {
+  width: 100%;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 5px;
+}
+
+.post-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+
+.comment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+
+.like-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.like-btn i {
+  margin-right: 5px;
+  transition: transform 0.2s ease;
+}
+
+.like-btn:hover i {
+  transform: scale(1.2);
+}
+
+.liked i {
+  color: red;
+}
+
+
+.comment-actions {
+  display: inline-flex;
+  gap: 8px;
+  margin-left: 10px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+  color: #e63946;
+}
+
+.like-btn.liked i {
+  color: red;
+}
+.reply-box {
+  margin-top: 5px;
+  display: flex;
+  gap: 5px;
+}
+
+.reply-box input {
+  flex: 1;
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.reply-send {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.reply-send:hover {
+  background: #0056b3;
+}
+
+.reply-item {
+  margin-left: 40px;
+  margin-top: 5px;
+  background: #f4f4f4;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.confirm-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.confirm-modal-content {
+  background-color: #fff; /* white background */
+  padding: 20px 25px;
+  border-radius: 12px;
+  width: 85%;
+  max-width: 320px;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.confirm-modal-buttons {
+  display: flex;
+  justify-content: center; /* buttons horizontally center */
+  gap: 15px; /* space between buttons */
+  margin-top: 15px;
+}
+
+.confirm-modal-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.confirm-modal-buttons button:first-child {
+  background-color: #007bff; /* blue */
+  color: #fff;
+}
+
+.confirm-modal-buttons button:last-child {
+  background-color: #f0f0f0; /* light y */
+  color: #333;
+}
+
+.confirm-modal-buttons button:hover {
+  opacity: 0.9;
+}
+.edit-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.edit-modal form {
+  background-color:rgb(59, 126, 146);
+  padding: 25px 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+.edit-image-preview {
+  width: 100%;
+  max-height: 250px; /* Thodi badi kar di modal me */
+  object-fit: contain; /* Puri image dikhaye, aspect ratio maintain */
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background-color: #f0f0f0; /* Agar image chhoti ho to background grey dikhe */
+}
+
+
+.edit-modal input[type="text"] {
+  width: 100%;
+  padding: 10px 6px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.custom-file-upload {
+  display: inline-block;
+  padding: 10px 15px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  transition: 0.2s;
+}
+
+.custom-file-upload:hover {
+  background-color: #0056b3;
+}
+
+.edit-modal-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.edit-modal-buttons button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.edit-modal-buttons button[type="submit"] {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.edit-modal-buttons button[type="button"] {
+  background-color: #ccc;
+  color: #333;
+}
+
+.edit-modal-buttons button:hover {
+  opacity: 0.9;
+}
+.dropdown-content button {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  margin: 4px 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff; /* blue color */
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.dropdown-content button:last-child {
+  background-color: #e63946; /* red for delete */
+}
+
+.dropdown-content button:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}

@@ -1,0 +1,72 @@
+/* Signin.css - matching Signup form theme */
+
+/* Box-sizing fix */
+.signin-form, .signin-form * {
+  box-sizing: border-box;
+}
+
+/* Form container */
+.signin-form {
+  max-width: 300px;
+  width: 90%;
+  margin: 120px auto;
+  padding: 25px 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #4caf50; /* green accent like signup */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Form heading */
+.signin-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #4caf50;
+}
+
+/* Input fields */
+.signin-form input {
+  width: 100%;
+  display: block;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.signin-form input:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+/* Error messages */
+.signin-form .error {
+  font-size: 12px;
+  margin-top: -8px;
+  margin-bottom: 10px;
+  color: red;
+}
+
+/* Submit button */
+.signin-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.signin-form button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
